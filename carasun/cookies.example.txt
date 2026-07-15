@@ -1,0 +1,5 @@
+# Rename this file to cookies.txt and paste a real logged-in cookie string.
+# Get it from DevTools → Network → any request to spiderman-ms-spiderman.sociolabs.io → copy the Cookie header.
+# The loader only needs the `token` and `session_id` cookies for auth; others are optional.
+# cookies.txt is gitignored — NEVER commit a real token.
+token=PASTE_JWT_HERE; session_id=PASTE_SESSION_ID_HERE

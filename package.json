@@ -1,0 +1,14 @@
+{
+  "name": "carasun-e2e-automation",
+  "version": "1.0.0",
+  "description": "Playwright E2E + API-load automation for the Carasun brand site (UAT)",
+  "private": true,
+  "scripts": {
+    "recon": "node carasun/recon.js",
+    "initial-load": "node carasun/initial-load.js",
+    "e2e": "node carasun/e2e.js"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  }
+}

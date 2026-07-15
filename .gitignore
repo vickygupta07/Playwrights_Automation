@@ -1,0 +1,7 @@
+node_modules/
+carasun/cookies.txt
+carasun-cookies.txt
+**/videos/
+**/shots/
+*.log
+qa-evidence/
