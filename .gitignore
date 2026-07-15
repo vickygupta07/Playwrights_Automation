@@ -5,3 +5,11 @@ carasun-cookies.txt
 **/shots/
 *.log
 qa-evidence/
+# secrets & generated auth (carasun-qa)
+**/.auth-state.json
+.env
+# playwright artifacts
+**/test-results/
+**/playwright-report/
+**/*.webm
+**/trace.zip

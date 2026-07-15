@@ -6,9 +6,13 @@
   "scripts": {
     "recon": "node carasun/recon.js",
     "initial-load": "node carasun/initial-load.js",
-    "e2e": "node carasun/e2e.js"
+    "e2e": "node carasun/e2e.js",
+    "test": "playwright test --config carasun-qa/playwright.config.js",
+    "test:headed": "HEADED=1 playwright test --config carasun-qa/playwright.config.js",
+    "report": "playwright show-report carasun-qa/playwright-report"
   },
   "dependencies": {
-    "playwright": "^1.57.0"
+    "playwright": "^1.57.0",
+    "@playwright/test": "^1.57.0"
   }
 }
